@@ -1,0 +1,6 @@
+.section{
+    background-color: #24353f;
+}
+input::placeholder {
+  color: #999; 
+}
